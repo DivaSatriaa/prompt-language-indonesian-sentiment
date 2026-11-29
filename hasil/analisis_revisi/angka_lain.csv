@@ -1,0 +1,13 @@
+butir,nilai
+"jumlah panggilan total (semua file, tanpa baris dobel)",29400.0
+total waktu inferensi (jam),14.85
+"rata-rata detik per panggilan, Gemma3-4B, uji P1+P2",2.54
+"rata-rata detik per panggilan, Llama3.1-8B, uji P1+P2",2.02
+"rata-rata detik per panggilan, Llama3.2-3B, uji P1+P2",1.55
+"rata-rata detik per panggilan, Qwen3-4B, uji P1+P2",0.6
+panjang teks uji: rata-rata kata,23.2
+panjang teks uji: maksimum kata,71.0
+panjang teks 600 baru: rata-rata kata,23.0
+panjang teks 600 baru: maksimum kata,77.0
+"baseline kelas mayoritas (negative), akurasi uji",0.3825
+"baseline kelas mayoritas (negative), macro-F1 uji",0.184

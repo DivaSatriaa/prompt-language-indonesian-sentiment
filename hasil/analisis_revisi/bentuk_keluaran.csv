@@ -1,0 +1,17 @@
+m,bentuk,jumlah
+Gemma3-4B,negative,3140
+Gemma3-4B,neutral,1255
+Gemma3-4B,positive,2955
+Llama3.1-8B,negatif,8
+Llama3.1-8B,negative,3324
+Llama3.1-8B,neutral,1489
+Llama3.1-8B,positif,361
+Llama3.1-8B,positive,2164
+Llama3.1-8B,suka,4
+Llama3.2-3B,n,1033
+Llama3.2-3B,negative,4652
+Llama3.2-3B,neutral,1454
+Llama3.2-3B,positive,211
+Qwen3-4B,negative,2981
+Qwen3-4B,neutral,1031
+Qwen3-4B,positive,3338

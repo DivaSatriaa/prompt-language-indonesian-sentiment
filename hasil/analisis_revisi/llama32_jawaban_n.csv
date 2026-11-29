@@ -1,0 +1,4 @@
+parafrasa,jumlah_invalid,isi_invalid,invalid_per_label,macro_f1_jika_n_neutral
+P1,141,n,"{'positive': 93, 'neutral': 45, 'negative': 3}",0.3791993144552939
+P2,201,n,"{'positive': 115, 'neutral': 69, 'negative': 17}",0.42264437087966494
+P3,153,n,"{'positive': 77, 'neutral': 57, 'negative': 19}",0.6138322948493865

@@ -1,0 +1,9 @@
+m,kondisi,bentuk,n
+Llama3.1-8B,CAMP,mengulang tiga label lalu label,4
+Llama3.1-8B,EN,mengulang tiga label lalu label,2
+Llama3.1-8B,ID,mengulang tiga label lalu label,42
+Llama3.2-3B,EN,lainnya,1
+Llama3.2-3B,EN,mengulang tiga label lalu label,4
+Llama3.2-3B,ID,huruf n saja,87
+Llama3.2-3B,ID,lainnya,2
+Llama3.2-3B,ID,mengulang daftar label K2,309

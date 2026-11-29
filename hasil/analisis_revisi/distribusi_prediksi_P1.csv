@@ -1,0 +1,13 @@
+model,kondisi,negative,neutral,positive,invalid
+Qwen3-4B,ID,162,67,171,0
+Qwen3-4B,EN,165,51,184,0
+Qwen3-4B,CAMP,168,63,169,0
+Gemma 3 4B,ID,181,59,160,0
+Gemma 3 4B,EN,174,67,159,0
+Gemma 3 4B,CAMP,172,62,166,0
+Llama 3.2 3B,ID,257,0,2,141
+Llama 3.2 3B,EN,274,122,4,0
+Llama 3.2 3B,CAMP,270,126,4,0
+Llama 3.1 8B,ID,195,60,145,0
+Llama 3.1 8B,EN,178,98,124,0
+Llama 3.1 8B,CAMP,180,72,148,0
